@@ -13,13 +13,13 @@
     "dotenv-cli": "^7.2.1",
     "dotenv-safe": "^8.2.0",
     "ley": "^0.8.1",
-    "next": "13.4.2",
+    "next": "15.5.18",
     "postgres": "^3.3.4",
     "randomcolor": "^0.6.2",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "sass": "^1.62.1",
-    "sharp": "^0.32.1",
+    "sharp": "^0.32.6",
     "tsm": "^2.3.0"
   },
   "devDependencies": {
